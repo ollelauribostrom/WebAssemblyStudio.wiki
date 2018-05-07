@@ -1,7 +1,12 @@
 Community bonding period 
 ------------------------
 _(April 23 - May 13)_   
-
+- [Example of Coveralls + Travis CI integration](https://github.com/ollelauribostrom/travis-coveralls-example)
+- [Examples of doing mutation testing with Stryker](https://github.com/ollelauribostrom/stryker-demos)
+- [PR #206: Including coverage measurement in travis build](https://github.com/wasdk/WebAssemblyStudio/pull/206)
+- [PR-Review of #211](https://github.com/wasdk/WebAssemblyStudio/pull/211)
+- [PR-Review of #209](https://github.com/wasdk/WebAssemblyStudio/pull/209)
+- [WIKI: Updated information about testing](https://github.com/wasdk/WebAssemblyStudio/wiki/Testing)
 
 Iteration 1
 -----------
