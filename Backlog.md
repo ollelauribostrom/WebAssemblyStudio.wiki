@@ -9,3 +9,14 @@
 | Phase 1 evaluation  | todo   |
 | Phase 2 evaluation  | todo   |
 | Final evaluation    | todo   |
+
+
+Test coverage as acceptance criteria
+------------------------------------
+
+
+Acceptance criteria
+-------------------
+
+
+
