@@ -1,6 +1,6 @@
 Community bonding period 
 ------------------------
-_(April 23 - May 13)_   
+_April 23 - May 13_   
 - [Example of Coveralls + Travis CI integration](https://github.com/ollelauribostrom/travis-coveralls-example)
 - [Examples of doing mutation testing with Stryker](https://github.com/ollelauribostrom/stryker-demos)
 - [PR #206: Including coverage measurement in travis build](https://github.com/wasdk/WebAssemblyStudio/pull/206)
@@ -11,7 +11,7 @@ _(April 23 - May 13)_
 
 Iteration 1
 -----------
-_(May 14 - May 27)_
+_May 14 - May 27_
 - Coverage report (including difference in coverage)
 - List of PRs
 - List of PR-reviews
@@ -19,7 +19,7 @@ _(May 14 - May 27)_
 
 Iteration 2
 -----------
-_(May 28 - Jun 10)_
+_May 28 - Jun 10_
 - Coverage report (including difference in coverage)
 - List of PRs
 - List of PR-reviews
@@ -27,7 +27,7 @@ _(May 28 - Jun 10)_
 
 Iteration 3
 -----------
-_(Jun 11 - Jun 24)_
+_Jun 11 - Jun 24_
 - Coverage report (including difference in coverage)
 - List of PRs
 - List of PR-reviews
@@ -35,7 +35,7 @@ _(Jun 11 - Jun 24)_
 
 Iteration 4
 -----------
-_(Jun 25 - Jul 8)_
+_Jun 25 - Jul 8_
 - Coverage report (including difference in coverage)
 - List of PRs
 - List of PR-reviews
@@ -43,7 +43,7 @@ _(Jun 25 - Jul 8)_
 
 Iteration 5
 -----------
-_(Jul 9 - Jul 22)_
+_Jul 9 - Jul 22_
 - Coverage report (including difference in coverage)
 - List of PRs
 - List of PR-reviews
@@ -51,7 +51,7 @@ _(Jul 9 - Jul 22)_
 
 Iteration 6
 -----------
-_(Jul 23 - Aug 5)_
+_Jul 23 - Aug 5_
 - Coverage report (including difference in coverage)
 - List of PRs
 - List of PR-reviews
