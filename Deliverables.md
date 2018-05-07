@@ -12,47 +12,47 @@ _(April 23 - May 13)_
 Iteration 1
 -----------
 _(May 14 - May 27)_
-- Coverage report (including difference in coverage).
+- Coverage report (including difference in coverage)
 - List of PRs
 - List of PR-reviews
-- Mutation test results.
+- Mutation test results
 
 Iteration 2
 -----------
 _(May 28 - Jun 10)_
-- Coverage report (including difference in coverage).
+- Coverage report (including difference in coverage)
 - List of PRs
 - List of PR-reviews
-- Mutation test results.
+- Mutation test results
 
 Iteration 3
 -----------
 _(Jun 11 - Jun 24)_
-- Coverage report (including difference in coverage).
+- Coverage report (including difference in coverage)
 - List of PRs
 - List of PR-reviews
-- Mutation test results.
+- Mutation test results
 
 Iteration 4
 -----------
 _(Jun 25 - Jul 8)_
-- Coverage report (including difference in coverage).
+- Coverage report (including difference in coverage)
 - List of PRs
 - List of PR-reviews
-- Mutation test results.
+- Mutation test results
 
 Iteration 5
 -----------
 _(Jul 9 - Jul 22)_
-- Coverage report (including difference in coverage).
+- Coverage report (including difference in coverage)
 - List of PRs
 - List of PR-reviews
-- Mutation test results.
+- Mutation test results
 
 Iteration 6
 -----------
 _(Jul 23 - Aug 5)_
-- Coverage report (including difference in coverage).
+- Coverage report (including difference in coverage)
 - List of PRs
 - List of PR-reviews
-- Mutation test results.
+- Mutation test results
