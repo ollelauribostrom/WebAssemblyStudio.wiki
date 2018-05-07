@@ -2,20 +2,19 @@ Backlog items
 -------------
 | ID | Task                | Files                                             | Status |
 | -- | ------------------- | ------------------------------------------------- | ------ |
-| 01 | Component tests     | src/components                                    | todo   |
+| 01 | Component tests     | src/components/*                                  | todo   |
 | 02 | Unit test: models   | src/model.ts                                      | todo   |
-| 03 | Unit test: actions  | src/actions, src/dispatcher.ts                    | todo   |
-| 04 | Unit test: stores   | src/stores                                        | todo   |
+| 03 | Unit test: actions  | src/actions/*, src/dispatcher.ts                  | todo   |
+| 04 | Unit test: stores   | src/stores/*                                      | todo   |
 | 05 | Unit test: services | src/service.ts, src/worker.ts, src/message.ts     | todo   |
-| 06 | Unit test: utils    | src/languages, src/utils, src/utils.ts, src/monaco-extra.ts, src/monaco-utils.ts, src/gulpy.ts, src/index.tsx, src/config.ts, src/errors.ts                      | todo   |
+| 06 | Unit test: utils    | src/languages/*, src/utils/*, src/utils.ts, src/monaco-extra.ts, src/monaco-utils.ts, src/gulpy.ts, src/index.tsx, src/config.ts, src/errors.ts            | todo   |
 | 07 | Phase 1 evaluation  | -                                                 | todo   |
 | 08 | Phase 2 evaluation  | -                                                 | todo   |
 | 09 | Final evaluation    | -                                                 | todo   |
 
-
 Test coverage as acceptance criteria
 ------------------------------------
-The goal of this project is not to reach 100% test coverage - but rather to ensure that WebAssembly Studio project contains a high quality test suite that is able to detect bugs and breaking changes. As discussed by [Martin Fowler](https://martinfowler.com/bliki/TestCoverage.html), using a specified level of test coverage as a target (or in this case an acceptance criteria) might lead to lower quality tests with the sole purpose of reaching that level. Test coverage is useful for finding untested parts of your code, but it does not say much about the quality of your tests. With that said, coverage will naturally increase significantly and is expected to be within the range of 85-95%. 
+The goal of this project is not to reach 100% test coverage - but rather to ensure that the WebAssembly Studio project contains a high quality test suite that is able to detect bugs and breaking changes. As discussed by [Martin Fowler](https://martinfowler.com/bliki/TestCoverage.html), using a specified level of test coverage as a target (or in this case an acceptance criteria) might lead to lower quality tests with the sole purpose of reaching that level. Test coverage is useful for finding untested parts of your code, but it does not say much about the quality of your tests. With that said, coverage will naturally increase and is expected to be within the range of 85-95% at the end of this project. 
 
 Acceptance criteria for all testing tasks
 -----------------------------------------
