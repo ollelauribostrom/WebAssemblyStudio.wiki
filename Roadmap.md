@@ -1,6 +1,6 @@
 Community bonding period 
 ------------------------
-_(April 23 - May 13)_   
+_April 23 - May 13_   
 - Do PR reviews
 - Continue to explore the source code including dependencies such as the Monaco Editor.
 - Investigate the possibility to include a measurement of test coverage in the Travis CI build process.
@@ -11,7 +11,7 @@ Iteration plan is found [here](https://github.com/ollelauribostrom/WebAssemblySt
 
 Iteration 1
 -----------
-_(May 14 - May 27)_
+_May 14 - May 27_
 - Generate initial coverage & mutation reports
 - Component tests
 - Work with open issues related to the tested components
@@ -31,7 +31,7 @@ _(May 28 - Jun 10)_
 
 Iteration 3
 -----------
-_(Jun 11 - Jun 24)_
+_Jun 11 - Jun 24_
 - Generate initial coverage & mutation reports
 - Component tests
 - Unit test: models
@@ -42,7 +42,7 @@ _(Jun 11 - Jun 24)_
 
 Iteration 4
 -----------
-_(Jun 25 - Jul 8)_
+_Jun 25 - Jul 8_
 - Generate initial coverage & mutation reports
 - Unit test: models
 - Unit test: actions
@@ -53,7 +53,7 @@ _(Jun 25 - Jul 8)_
 
 Iteration 5
 -----------
-_(Jul 9 - Jul 22)_
+_Jul 9 - Jul 22_
 - Generate initial coverage & mutation reports
 - Unit test: services
 - Unit test: utils
@@ -64,7 +64,7 @@ _(Jul 9 - Jul 22)_
 
 Iteration 6
 -----------
-_(Jul 23 - Aug 5)_
+_Jul 23 - Aug 5_
 - Generate initial coverage & mutation reports
 - Unit test: services
 - Unit test: utils
