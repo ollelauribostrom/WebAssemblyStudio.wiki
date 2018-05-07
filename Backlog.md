@@ -15,10 +15,11 @@ Backlog items
 
 Test coverage as acceptance criteria
 ------------------------------------
-
+The goal of this project is not to reach 100% test coverage - but rather to ensure that WebAssembly Studio project contains a high quality test suite that is able to detect bugs and breaking changes. As discussed by [Martin Fowler](https://martinfowler.com/bliki/TestCoverage.html), using a specified level of test coverage as a target (or in this case an acceptance criteria) might lead to lower quality tests with the sole purpose of reaching that level. Test coverage is useful for finding untested parts of your code, but it does not say much about the quality of your tests. With that said, coverage will naturally increase significantly and is expected to be within the range of 85-95%. 
 
 Acceptance criteria
 -------------------
-
+01 - Component tests:
+02 - Unit test: models: 
 
 
