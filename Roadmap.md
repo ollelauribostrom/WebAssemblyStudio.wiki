@@ -7,7 +7,8 @@ _April 23 - May 13_
 - Experiment with mutation testing using Stryker.
 - Refine the project plan (finalizing deadlines and milestones, adding more detail)
 
-Iteration plan is found [here](https://github.com/ollelauribostrom/WebAssemblyStudio/projects/1)
+Iteration plan is found [here](https://github.com/ollelauribostrom/WebAssemblyStudio/projects/1)   
+Deliverables are found [here](https://github.com/ollelauribostrom/WebAssemblyStudio/wiki/Deliverables)
 
 Iteration 1
 -----------
