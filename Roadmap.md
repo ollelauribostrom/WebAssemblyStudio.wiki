@@ -8,7 +8,7 @@ _April 23 - May 13_
 - Refine the project plan (finalizing deadlines and milestones, adding more detail)
 
 Iteration plan is found [here](https://github.com/ollelauribostrom/WebAssemblyStudio/projects/1)   
-Deliverables are found [here](https://github.com/ollelauribostrom/WebAssemblyStudio/wiki/Deliverables)
+Deliverables are found [here](https://github.com/ollelauribostrom/WebAssemblyStudio/wiki/Deliverables#community-bonding-period)
 
 Iteration 1
 -----------
