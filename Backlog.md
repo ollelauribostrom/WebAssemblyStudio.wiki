@@ -20,7 +20,7 @@ The goal of this project is not to reach 100% test coverage - but rather to ensu
 Acceptance criteria for all testing tasks
 -----------------------------------------
 - The tests are easy to understand
-- The tests are covering all crucial scenarios/paths (Coverage is measured)
+- The tests are covering all crucial scenarios/paths in the specified files (Coverage is measured)
 - The tests are fast (Mocks are used to replace async functionality)
 - The tests are effective in catching bugs (Mutation testing have been performed to ensure a low level of surviving mutants)
 
