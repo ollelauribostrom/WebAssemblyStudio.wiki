@@ -10,6 +10,7 @@ _April 23 - May 13_
 - [Opened PR #736 in Stryker repo for better integration with WebAssembly Studio](https://github.com/stryker-mutator/stryker/pull/736)
 - [Refined project plan](https://github.com/ollelauribostrom/WebAssemblyStudio/wiki)
 - [Iteration plan #1](https://github.com/ollelauribostrom/WebAssemblyStudio/projects/2)
+- [PR #213: Adding stryker (mutation testing)](https://github.com/wasdk/WebAssemblyStudio/pull/213)
 
 Iteration 1
 -----------
