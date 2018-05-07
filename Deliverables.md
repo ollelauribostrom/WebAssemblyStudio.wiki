@@ -8,6 +8,8 @@ _April 23 - May 13_
 - [PR-Review of #209](https://github.com/wasdk/WebAssemblyStudio/pull/209)
 - [WIKI: Updated information about testing](https://github.com/wasdk/WebAssemblyStudio/wiki/Testing)
 - [Opened PR #736 in Stryker repo for better integration with WebAssembly Studio](https://github.com/stryker-mutator/stryker/pull/736)
+- [Refined project plan](https://github.com/ollelauribostrom/WebAssemblyStudio/wiki)
+- [Iteration plan #1](https://github.com/ollelauribostrom/WebAssemblyStudio/projects/2)
 
 Iteration 1
 -----------
