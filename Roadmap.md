@@ -38,7 +38,7 @@ _(Jun 11 - Jun 24)_
 - Work with open issues related to the tested components/models
 - Do PR reviews
 - Generate final coverage & mutation reports
-- Phase 1 evaluation
+- Phase 1 evaluation (15 Jun)
 
 Iteration 4
 -----------
@@ -60,7 +60,7 @@ _(Jul 9 - Jul 22)_
 - Work with open issues related to services/utils
 - Do PR reviews
 - Generate final coverage & mutation reports
-- Phase 2 evaluation
+- Phase 2 evaluation (13 Jul)
 
 Iteration 6
 -----------
@@ -71,4 +71,4 @@ _(Jul 23 - Aug 5)_
 - Work with open issues related to services/utils
 - Do PR reviews
 - Generate final coverage & mutation reports
-- Final evaluation
+- Final evaluation (14 Aug)
