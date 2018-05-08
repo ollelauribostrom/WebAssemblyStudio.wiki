@@ -13,7 +13,7 @@ Deliverables are found [here](https://github.com/ollelauribostrom/WebAssemblyStu
 
 Iteration 1
 -----------
-_May 14 - May 27_ (Semester still ongoing, available 20hrs/week)
+_May 14 - May 27_ (Semester still ongoing, available about 20-25hrs/week)
 - Component tests
 - Work with open issues related to the tested components
 - Do PR reviews
