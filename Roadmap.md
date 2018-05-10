@@ -59,7 +59,7 @@ _Jun 25 - Jul 8_
 - Generate coverage & mutation reports
 - Plan the next iteration
 
-🚩Milestone 1/7: Backlog item 02 done (Unit test: models) 
+🚩Milestone 1/7: Backlog item 02 done (Unit test: models)  
 🚩Milestone 8/7: Backlog item 01 done (Component tests)   
 
 Iteration 5
