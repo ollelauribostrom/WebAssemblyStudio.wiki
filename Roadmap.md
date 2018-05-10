@@ -25,13 +25,16 @@ Iteration plan is found [here](https://github.com/ollelauribostrom/WebAssemblySt
 Iteration 2
 -----------
 _(May 28 - Jun 10)_
-- Component tests
 - Unit test: actions
 - Unit test: stores
-- Work with open issues related to tested components/actions/stores
+- Component tests
+- Work with open issues related to tested actions/stores/components
 - Do PR reviews
 - Generate coverage & mutation reports
 - Plan the next iteration
+
+🚩Milestone 3/6: Backlog item 03 done (Unit test: actions)   
+🚩Milestone 3/6: Backlog item 04 done (Unit test: stores) 
 
 Iteration 3
 -----------
@@ -44,6 +47,8 @@ _Jun 11 - Jun 24_
 - Phase 1 evaluation (15 Jun)
 - Plan the next iteration
 
+🚩Milestone 15/6: Backlog item 07 done (Phase 1 evaluation)
+
 Iteration 4
 -----------
 _Jun 25 - Jul 8_
@@ -53,6 +58,9 @@ _Jun 25 - Jul 8_
 - Do PR reviews
 - Generate coverage & mutation reports
 - Plan the next iteration
+
+🚩Milestone 8/7: Backlog item 01 done (Component tests)   
+🚩Milestone 8/7: Backlog item 02 done (Unit test: models) 
 
 Iteration 5
 -----------
@@ -65,6 +73,8 @@ _Jul 9 - Jul 22_
 - Phase 2 evaluation (13 Jul)
 - Plan the next iteration
 
+🚩Milestone 13/7: Backlog item 08 done (Phase 2 evaluation) 
+
 Iteration 6
 -----------
 _Jul 23 - Aug 5_
@@ -74,3 +84,6 @@ _Jul 23 - Aug 5_
 - Do PR reviews
 - Generate coverage & mutation reports
 - Final evaluation (14 Aug)
+
+🚩Milestone 5/8: Backlog item 05 done (Unit test: services)   
+🚩Milestone 5/8: Backlog item 06 done (Unit test: utils)
