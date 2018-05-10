@@ -26,7 +26,9 @@ Iteration 2
 -----------
 _(May 28 - Jun 10)_
 - Component tests
-- Work with open issues related to the tested components
+- Unit test: actions
+- Unit test: stores
+- Work with open issues related to tested components/actions/stores
 - Do PR reviews
 - Generate coverage & mutation reports
 - Plan the next iteration
@@ -45,10 +47,9 @@ _Jun 11 - Jun 24_
 Iteration 4
 -----------
 _Jun 25 - Jul 8_
+- Component tests
 - Unit test: models
-- Unit test: actions
-- Unit test: stores
-- Work with open issues related to models/actions/stores
+- Work with open issues related to the tested components/models
 - Do PR reviews
 - Generate coverage & mutation reports
 - Plan the next iteration
