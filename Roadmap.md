@@ -21,6 +21,7 @@ _May 14 - May 27_ (Semester still ongoing, available about 20-25hrs/week)
 - Plan the next iteration
 
 Iteration plan is found [here](https://github.com/ollelauribostrom/WebAssemblyStudio/projects/2)
+Deliverables are found [here](https://github.com/ollelauribostrom/WebAssemblyStudio/wiki/Deliverables#iteration-1)
 
 Iteration 2
 -----------
