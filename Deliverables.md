@@ -15,10 +15,7 @@ _April 23 - May 13_
 Iteration 1
 -----------
 _May 14 - May 27_
-- Coverage report (including difference in coverage)
-- List of PRs
-- List of PR-reviews
-- Mutation test results
+- [Initial coverage report](https://ollelauribostrom.github.io/gsoc/#coverage-2018-05-12)
 
 Iteration 2
 -----------
