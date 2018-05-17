@@ -17,6 +17,7 @@ Iteration 1
 _May 14 - May 27_
 - [Initial coverage report \[master @ 3557d96\]](https://ollelauribostrom.github.io/gsoc/#coverage-2018-05-12)
 - [Initial mutation report \[master @ 9f0b065\]](https://ollelauribostrom.github.io/gsoc/#mutation-2018-05-14)
+- [PR #219: Added Editor tests](https://github.com/wasdk/WebAssemblyStudio/pull/219)
 
 Iteration 2
 -----------
