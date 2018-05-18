@@ -18,6 +18,10 @@ _May 14 - May 27_
 - [Initial coverage report \[master @ 3557d96\]](https://ollelauribostrom.github.io/gsoc/#coverage-2018-05-12)
 - [Initial mutation report \[master @ 9f0b065\]](https://ollelauribostrom.github.io/gsoc/#mutation-2018-05-14)
 - [PR #219: Added Editor tests](https://github.com/wasdk/WebAssemblyStudio/pull/219)
+- [PR-Review of #222](https://github.com/wasdk/WebAssemblyStudio/pull/222)
+- [PR-Review of #223](https://github.com/wasdk/WebAssemblyStudio/pull/223)
+- [PR #224: Fixes #190 - Clipped Monaco context menu ](https://github.com/wasdk/WebAssemblyStudio/pull/224)
+- [PR #226: Fixes #193 - Mouse wheel click triggers popup blocker ](https://github.com/wasdk/WebAssemblyStudio/pull/226)
 
 Iteration 2
 -----------
