@@ -21,7 +21,9 @@ _May 14 - May 27_
 - [PR-Review of #222](https://github.com/wasdk/WebAssemblyStudio/pull/222)
 - [PR-Review of #223](https://github.com/wasdk/WebAssemblyStudio/pull/223)
 - [PR #224: Fixes #190 - Clipped Monaco context menu ](https://github.com/wasdk/WebAssemblyStudio/pull/224)
-- [PR #226: Fixes #193 - Mouse wheel click triggers popup blocker ](https://github.com/wasdk/WebAssemblyStudio/pull/226)
+- [PR #226: Fixes #193 - Mouse wheel click triggers popup blocker](https://github.com/wasdk/WebAssemblyStudio/pull/226)
+- [PR #229: Adding --maxWorkers option to make jest run faster on Travis](https://github.com/wasdk/WebAssemblyStudio/pull/229)
+- [PR #230: Fixing context menu issues](https://github.com/wasdk/WebAssemblyStudio/pull/230)
 
 Iteration 2
 -----------
