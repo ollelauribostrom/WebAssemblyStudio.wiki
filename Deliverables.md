@@ -24,6 +24,8 @@ _May 14 - May 27_
 - [PR #226: Fixes #193 - Mouse wheel click triggers popup blocker](https://github.com/wasdk/WebAssemblyStudio/pull/226)
 - [PR #229: Adding --maxWorkers option to make jest run faster on Travis](https://github.com/wasdk/WebAssemblyStudio/pull/229)
 - [PR #230: Fixing context menu issues](https://github.com/wasdk/WebAssemblyStudio/pull/230)
+- [PR #221: Removing lib/monaco-editor dependency](https://github.com/wasdk/WebAssemblyStudio/pull/221)
+- [PR #234: Improving tests for shared components](https://github.com/wasdk/WebAssemblyStudio/pull/234) 
 
 Iteration 2
 -----------
