@@ -25,7 +25,10 @@ _May 14 - May 27_
 - [PR #229: Adding --maxWorkers option to make jest run faster on Travis](https://github.com/wasdk/WebAssemblyStudio/pull/229)
 - [PR #230: Fixing context menu issues](https://github.com/wasdk/WebAssemblyStudio/pull/230)
 - [PR #221: Removing lib/monaco-editor dependency](https://github.com/wasdk/WebAssemblyStudio/pull/221)
-- [PR #234: Improving tests for shared components](https://github.com/wasdk/WebAssemblyStudio/pull/234) 
+- [PR #234: Improving tests for shared components](https://github.com/wasdk/WebAssemblyStudio/pull/234)
+- [Coverage report \[master @ 07ca25e\]](https://ollelauribostrom.github.io/gsoc/#coverage-2018-05-27)
+- [Mutation report \[master @ 07ca25e\]](https://ollelauribostrom.github.io/gsoc/#mutation-2018-05-27)
+- [Iteration report](https://github.com/ollelauribostrom/WebAssemblyStudio/wiki/Iteration-Reports#iteration-1)
 
 Iteration 2
 -----------
