@@ -39,7 +39,7 @@ _May 28 - Jun 10_
 - [PR #243: Added arc tests](https://github.com/wasdk/WebAssemblyStudio/pull/243)
 - [PR #244: Added AppActions tests](https://github.com/wasdk/WebAssemblyStudio/pull/244)
 - [PR #248: Adding tests for Split component](https://github.com/wasdk/WebAssemblyStudio/pull/248)
-- [PR #249: Added analyse command](https://github.com/wasdk/WebAssemblyStudio/pull/244)
+- [PR #249: Added analyse command](https://github.com/wasdk/WebAssemblyStudio/pull/249)
 
 
 Iteration 3
