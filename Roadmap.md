@@ -34,8 +34,8 @@ _(May 28 - Jun 10)_
 - Generate coverage & mutation reports
 - Plan the next iteration
 
-🚩Milestone 3/6: Backlog item 03 done (Unit test: actions)   
-🚩Milestone 3/6: Backlog item 04 done (Unit test: stores) 
+✅Milestone 3/6: Backlog item 03 done (Unit test: actions)   
+✅Milestone 3/6: Backlog item 04 done (Unit test: stores) 
 
 Iteration 3
 -----------
