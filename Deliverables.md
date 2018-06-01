@@ -33,10 +33,14 @@ _May 14 - May 27_
 Iteration 2
 -----------
 _May 28 - Jun 10_
-- Coverage report (including difference in coverage)
-- List of PRs
-- List of PR-reviews
-- Mutation test results
+- [PR #236: Adding jest-enzyme as dev-dependency](https://github.com/wasdk/WebAssemblyStudio/pull/236)
+- [PR #240: Added AppStore tests](https://github.com/wasdk/WebAssemblyStudio/pull/240)
+- [PR #242: Added ArcActions tests](https://github.com/wasdk/WebAssemblyStudio/pull/242)
+- [PR #243: Added arc tests](https://github.com/wasdk/WebAssemblyStudio/pull/243)
+- [PR #244: Added AppActions tests](https://github.com/wasdk/WebAssemblyStudio/pull/244)
+- [PR #248: Adding tests for Split component](https://github.com/wasdk/WebAssemblyStudio/pull/248)
+- [PR #249: Added analyse command](https://github.com/wasdk/WebAssemblyStudio/pull/244)
+
 
 Iteration 3
 -----------
