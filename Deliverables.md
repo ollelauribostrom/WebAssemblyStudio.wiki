@@ -42,8 +42,13 @@ _May 28 - Jun 10_
 - [PR #249: Added analyse command](https://github.com/wasdk/WebAssemblyStudio/pull/249)
 - [PR #278: Fixing bug related to editor scroll after closing context menu](https://github.com/wasdk/WebAssemblyStudio/pull/278)
 - [PR #280: Adding tests for UploadFileDialog component](https://github.com/wasdk/WebAssemblyStudio/pull/280)
+- [PR #281: Remove forceUpdate from src/components/UploadFileDialog.tsx](https://github.com/wasdk/WebAssemblyStudio/pull/281)
 - [PR #282: Ignoring Typescript declaration files when collecting coverage](https://github.com/wasdk/WebAssemblyStudio/pull/282)
-
+- [PR #284: Adding tests for Workspace](https://github.com/wasdk/WebAssemblyStudio/pull/284)
+- [PR #285: Improving test assertions with jest-enzyme](https://github.com/wasdk/WebAssemblyStudio/pull/285)
+- [PR #287: Fixing issue that makes it impossible to move file/folder](https://github.com/wasdk/WebAssemblyStudio/pull/287)
+- [PR #289: Remove forceUpdate from src/components/Workspace.tsx](https://github.com/wasdk/WebAssemblyStudio/pull/289)
+- [PR #290: Remove forceUpdate from src/components/editor/ViewTabs.tsx](https://github.com/wasdk/WebAssemblyStudio/pull/290)
 
 Iteration 3
 -----------
