@@ -7,3 +7,14 @@ The focus during this initial iteration has been put on working with editor rela
 - **Mutation score** (higher is better): 10.49%, 523/5061 _(from: 4.77%, 230/4902)_
 
 A list of deliverables is found [here](https://github.com/ollelauribostrom/WebAssemblyStudio/wiki/Deliverables#iteration-1)
+
+
+### Iteration 2
+_May 28 - Jun 10_
+
+_todo_
+
+- **Test coverage**: 43.58% Statements, 34.17% Branches, 38.63% Functions, 44.84% Lines _(from: 30.96% Statements, 23.96% Branches, 25.67% Functions, 31.82% Lines)_
+- **Mutation score** (higher is better): _todo_
+
+A list of deliverables is found [here](https://github.com/ollelauribostrom/WebAssemblyStudio/wiki/Deliverables#iteration-2)
