@@ -49,6 +49,9 @@ _May 28 - Jun 10_
 - [PR #287: Fixing issue that makes it impossible to move file/folder](https://github.com/wasdk/WebAssemblyStudio/pull/287)
 - [PR #289: Remove forceUpdate from src/components/Workspace.tsx](https://github.com/wasdk/WebAssemblyStudio/pull/289)
 - [PR #290: Remove forceUpdate from src/components/editor/ViewTabs.tsx](https://github.com/wasdk/WebAssemblyStudio/pull/290)
+- [Coverage report \[master @ bcd1177\]](https://ollelauribostrom.github.io/gsoc/#coverage-2018-06-09)
+- [Mutation report \[master @ bcd1177\]](https://ollelauribostrom.github.io/gsoc/#mutation-2018-06-09)
+- [Iteration report](https://github.com/ollelauribostrom/WebAssemblyStudio/wiki/Iteration-Reports#iteration-2)
 
 Iteration 3
 -----------
