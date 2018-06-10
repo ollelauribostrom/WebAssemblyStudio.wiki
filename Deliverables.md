@@ -40,6 +40,7 @@ _May 28 - Jun 10_
 - [PR #244: Added AppActions tests](https://github.com/wasdk/WebAssemblyStudio/pull/244)
 - [PR #248: Adding tests for Split component](https://github.com/wasdk/WebAssemblyStudio/pull/248)
 - [PR #249: Added analyse command](https://github.com/wasdk/WebAssemblyStudio/pull/249)
+- [PR-Review of #253](https://github.com/wasdk/WebAssemblyStudio/pull/253)
 - [PR #278: Fixing bug related to editor scroll after closing context menu](https://github.com/wasdk/WebAssemblyStudio/pull/278)
 - [PR #280: Adding tests for UploadFileDialog component](https://github.com/wasdk/WebAssemblyStudio/pull/280)
 - [PR #281: Remove forceUpdate from src/components/UploadFileDialog.tsx](https://github.com/wasdk/WebAssemblyStudio/pull/281)
