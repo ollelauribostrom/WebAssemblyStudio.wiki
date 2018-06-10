@@ -8,7 +8,7 @@ Backlog items
 | 04 | Unit test: stores   | src/stores/*                                      | done   |
 | 05 | Unit test: services | src/service.ts, src/worker.ts, src/message.ts     | todo   |
 | 06 | Unit test: utils    | src/languages/*, src/utils/*, src/utils.ts, src/monaco-extra.ts, src/monaco-utils.ts, src/gulpy.ts, src/index.tsx, src/config.ts, src/errors.ts            | todo   |
-| 07 | Phase 1 evaluation  | -                                                 | todo   |
+| 07 | Phase 1 evaluation  | -                                                 | doing   |
 | 08 | Phase 2 evaluation  | -                                                 | todo   |
 | 09 | Final evaluation    | -                                                 | todo   |
 
