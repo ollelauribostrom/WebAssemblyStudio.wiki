@@ -49,18 +49,17 @@ _Jun 11 - Jun 24_
 - Plan the next iteration
 
 🚩Milestone 15/6: Backlog item 07 done (Phase 1 evaluation)
+🚩Milestone 24/6: Backlog item 02 done (Unit test: models)  
 
 Iteration 4
 -----------
 _Jun 25 - Jul 8_
 - Component tests
-- Unit test: models
-- Work with open issues related to the tested components/models
+- Work with open issues related to the tested components
 - Do PR reviews
 - Generate coverage & mutation reports
 - Plan the next iteration
 
-🚩Milestone 1/7: Backlog item 02 done (Unit test: models)  
 🚩Milestone 8/7: Backlog item 01 done (Component tests)   
 
 Iteration 5
