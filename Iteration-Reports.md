@@ -14,7 +14,7 @@ _May 28 - Jun 10_
 
 _todo_
 
-- **Test coverage**: 43.58% Statements, 34.17% Branches, 38.63% Functions, 44.84% Lines _(from: 30.96% Statements, 23.96% Branches, 25.67% Functions, 31.82% Lines)_
+- **Test coverage**: 43.52% Statements, 34.17% Branches, 38.57% Functions, 44.78% Lines _(from: 30.96% Statements, 23.96% Branches, 25.67% Functions, 31.82% Lines)_
 - **Mutation score** (higher is better): 18.00%, 914/5138 _(from: 10.49%, 523/5061)_
 
 A list of deliverables is found [here](https://github.com/ollelauribostrom/WebAssemblyStudio/wiki/Deliverables#iteration-2)
