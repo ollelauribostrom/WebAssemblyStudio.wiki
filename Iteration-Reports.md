@@ -14,11 +14,11 @@ A list of deliverables is found [here](https://github.com/ollelauribostrom/WebAs
 ### Iteration 2
 _May 28 - Jun 10_
 
-During iteration 2, tests have been added to cover the application store as well as all corresponding actions in the Flux architecture. This helps verifying that important key-functionality keeps working as expected as the application evolves. 
+During iteration 2, tests have been added to cover the application store and all corresponding actions in the Flux architecture. This helps verifying that important key-functionality keeps working as expected as the application evolves. 
 
-The use of forceUpdate has been removed from several React components in favor of using the normal lifecycle methods + reading from state/props. Component tests have also been added to verify the behavior of the changed components and their corresponding utilities.
+The use of forceUpdate has been removed from several components in favor of using the normal React lifecycle methods and reading from state/props. The changes has been verified by adding tests covering the changed components and their corresponding utilities.
 
-Worth mentioning is also the addition of the assertion library jest-enzyme to the project. This adds a bunch of useful assertions and helps produce more useful error messages when tests fail. The benefits of jest-enzyme will be further explained in a Medium article to be published during Iteration 3.
+Worth mentioning is also the addition of the assertion library jest-enzyme. This library adds a bunch of useful to project, that makes the tests easier to read and helps produce more useful error messages when tests fail. The benefits of jest-enzyme will be further explained in a Medium article to be published during Iteration 3.
 
 
 - **Test coverage**: 43.52% Statements, 34.17% Branches, 38.57% Functions, 44.78% Lines _(from: 30.96% Statements, 23.96% Branches, 25.67% Functions, 31.82% Lines)_
