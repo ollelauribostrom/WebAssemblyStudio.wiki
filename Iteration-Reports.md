@@ -16,7 +16,7 @@ _May 28 - Jun 10_
 
 During iteration 2, tests have been added to cover the application store as well as all corresponding actions in the Flux architecture. This helps verifying that important key-functionality keeps working as expected as the application evolves. 
 
-The use of forceUpdate has been from several React components in favor of using the normal lifecycle methods + reading from state/props. Component tests have also been added to verify the behavior of the changed components and their corresponding utilities.
+The use of forceUpdate has been removed from several React components in favor of using the normal lifecycle methods + reading from state/props. Component tests have also been added to verify the behavior of the changed components and their corresponding utilities.
 
 Worth mentioning is also the addition of the assertion library jest-enzyme to the project. This adds a bunch of useful assertions and helps produce more useful error messages when tests fail. The benefits of jest-enzyme will be further explained in a Medium article to be published during Iteration 3.
 
