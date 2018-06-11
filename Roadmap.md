@@ -48,7 +48,7 @@ _Jun 11 - Jun 24_
 - Phase 1 evaluation (15 Jun)
 - Plan the next iteration
 
-🚩Milestone 15/6: Backlog item 07 done (Phase 1 evaluation)   
+✅Milestone 15/6: Backlog item 07 done (Phase 1 evaluation)   
 🚩Milestone 24/6: Backlog item 02 done (Unit test: models)  
 
 Iteration 4
