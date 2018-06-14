@@ -57,10 +57,12 @@ _May 28 - Jun 10_
 Iteration 3
 -----------
 _Jun 11 - Jun 24_
-- Coverage report (including difference in coverage)
-- List of PRs
-- List of PR-reviews
-- Mutation test results
+- [PR #292: Ignoring Typescript declaration files when running mutation testing](https://github.com/wasdk/WebAssemblyStudio/pull/292)
+- [PR #293: Adding tests for EventDispatcher class](https://github.com/wasdk/WebAssemblyStudio/pull/293)
+- [PR #294: Adding tests for Problem class](https://github.com/wasdk/WebAssemblyStudio/pull/294)
+- [PR #295: Adding tests for Problems](https://github.com/wasdk/WebAssemblyStudio/pull/295)
+- [PR #296: Removing nested classes and adding tests (Controller, DnD, Template)](https://github.com/wasdk/WebAssemblyStudio/pull/296)
+- [PR #297: Listen to onDidChangeProblems in ControlCenter.tsx](https://github.com/wasdk/WebAssemblyStudio/pull/297)
 
 Iteration 4
 -----------
