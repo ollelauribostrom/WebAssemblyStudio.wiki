@@ -3,7 +3,7 @@ Backlog items
 | ID | Task                | Files                                             | Status |
 | -- | ------------------- | ------------------------------------------------- | ------ |
 | 01 | Component tests     | src/components/*                                  | doing   |
-| 02 | Unit test: models   | src/model.ts                                      | doing   |
+| 02 | Unit test: models   | src/model.ts                                      | done   |
 | 03 | Unit test: actions  | src/actions/*, src/dispatcher.ts                  | done   |
 | 04 | Unit test: stores   | src/stores/*                                      | done |
 | 05 | Unit test: services | src/service.ts, src/worker.ts, src/message.ts     | todo   |
