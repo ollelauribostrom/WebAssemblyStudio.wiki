@@ -25,3 +25,12 @@ Worth mentioning is also the addition of the assertion library jest-enzyme. This
 - **Mutation score** (higher is better): 18.00%, 914/5138 _(from: 10.49%, 523/5061)_
 
 A list of deliverables is found [here](https://github.com/ollelauribostrom/WebAssemblyStudio/wiki/Deliverables#iteration-2)
+
+### Iteration 3
+_Jun 11 - Jun 24_
+_todo_
+
+- **Test coverage**:  _(from: 43.52% Statements, 34.17% Branches, 38.57% Functions, 44.78% Lines)_
+- **Mutation score** (higher is better):  _(from: 18.00%, 914/5138)_
+
+A list of deliverables is found [here](https://github.com/ollelauribostrom/WebAssemblyStudio/wiki/Deliverables#iteration-3)
