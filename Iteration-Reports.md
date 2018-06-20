@@ -27,7 +27,7 @@ Worth mentioning is also the addition of the assertion library jest-enzyme. This
 A list of deliverables is found [here](https://github.com/ollelauribostrom/WebAssemblyStudio/wiki/Deliverables#iteration-2)
 
 ### Iteration 3
-_Jun 11 - Jun 24_
+_Jun 11 - Jun 24_   
 _todo_
 
 - **Test coverage**:  _(from: 43.52% Statements, 34.17% Branches, 38.57% Functions, 44.78% Lines)_
