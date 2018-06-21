@@ -63,6 +63,17 @@ _Jun 11 - Jun 24_
 - [PR #295: Adding tests for Problems](https://github.com/wasdk/WebAssemblyStudio/pull/295)
 - [PR #296: Removing nested classes and adding tests (Controller, DnD, Template)](https://github.com/wasdk/WebAssemblyStudio/pull/296)
 - [PR #297: Listen to onDidChangeProblems in ControlCenter.tsx](https://github.com/wasdk/WebAssemblyStudio/pull/297)
+- [PR #299: Adding tests for File class](https://github.com/wasdk/WebAssemblyStudio/pull/299)
+- [PR #300: Fixes issue #291](https://github.com/wasdk/WebAssemblyStudio/pull/300)
+- [PR #302: Adding Sentry and ErrorBoundary](https://github.com/wasdk/WebAssemblyStudio/pull/302)
+- [PR #303: Adding tests for Directory class](https://github.com/wasdk/WebAssemblyStudio/pull/303)
+- [PR #304: Adding tests for Project class](https://github.com/wasdk/WebAssemblyStudio/pull/304)
+- [PR #305: Adding tests for ModelRef class](https://github.com/wasdk/WebAssemblyStudio/pull/305)
+- [PR #306: Adding tests for FileType utils](https://github.com/wasdk/WebAssemblyStudio/pull/306)
+- [PR #307: Limiting the amount of actions in upload file/dir dialog](https://github.com/wasdk/WebAssemblyStudio/pull/307)
+- [PR #308: Fix bug in Split.tsx: Should not be in a dragging state](https://github.com/wasdk/WebAssemblyStudio/pull/308)
+- [PR #309: Adding tests for DirectoryTree](https://github.com/wasdk/WebAssemblyStudio/pull/309)
+- [PR #310: Extract models from model.ts](https://github.com/wasdk/WebAssemblyStudio/pull/310)
 
 Iteration 4
 -----------
