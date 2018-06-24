@@ -28,9 +28,16 @@ A list of deliverables is found [here](https://github.com/ollelauribostrom/WebAs
 
 ### Iteration 3
 _Jun 11 - Jun 24_   
-_todo_
 
-- **Test coverage**:  _(from: 43.52% Statements, 34.17% Branches, 38.57% Functions, 44.78% Lines)_
-- **Mutation score** (higher is better):  _(from: 18.00%, 914/5138)_
+First of all, the project has now passed the first evaluation and is on track with the laid out roadmap. The goal is to finish testing all of the component during the next iteration.
+
+During iteration 3, unit tests have been added to cover all of the model classes as well as some associated utility functions. Each model has also been extracted into its own file to make it easier to navigate the models and to measure the coverage and mutation score of each class.
+
+Tests have also been added for the Problems and DirectoryTree components. These components have previously contained some nested classes which have now been broken out to simplify the testing process. As a bonus, this also means that some functionality now can be shared between components.
+
+Furthermore, be able to catch and log errors originating in the front end - Sentry and the new (since React 16) concept of Error Boundaries have been introduced into the project. This setup has already catched a few errors and will be evaluated further during the next iteration. 
+
+- **Test coverage**: 57.74% Statements, 57.19% Branches, 50.14% Functions, 59.47% Lines _(from: 43.52% Statements, 34.17% Branches, 38.57% Functions, 44.78% Lines)_
+- **Mutation score** (higher is better): 36.70%, 1886/5174 _(from: 18.00%, 914/5138)_
 
 A list of deliverables is found [here](https://github.com/ollelauribostrom/WebAssemblyStudio/wiki/Deliverables#iteration-3)
