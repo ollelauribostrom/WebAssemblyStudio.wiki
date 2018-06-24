@@ -74,6 +74,9 @@ _Jun 11 - Jun 24_
 - [PR #308: Fix bug in Split.tsx: Should not be in a dragging state](https://github.com/wasdk/WebAssemblyStudio/pull/308)
 - [PR #309: Adding tests for DirectoryTree](https://github.com/wasdk/WebAssemblyStudio/pull/309)
 - [PR #310: Extract models from model.ts](https://github.com/wasdk/WebAssemblyStudio/pull/310)
+- [Coverage report \[master @ eba017b\]](https://ollelauribostrom.github.io/gsoc/#coverage-2018-06-24)
+- [Mutation report \[master @ eba017b\]](https://ollelauribostrom.github.io/gsoc/#mutation-2018-06-24)
+- [Iteration report](https://github.com/ollelauribostrom/WebAssemblyStudio/wiki/Iteration-Reports#iteration-3)
 
 Iteration 4
 -----------
