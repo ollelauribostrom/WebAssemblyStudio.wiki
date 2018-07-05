@@ -74,6 +74,7 @@ _Jun 11 - Jun 24_
 - [PR #308: Fix bug in Split.tsx: Should not be in a dragging state](https://github.com/wasdk/WebAssemblyStudio/pull/308)
 - [PR #309: Adding tests for DirectoryTree](https://github.com/wasdk/WebAssemblyStudio/pull/309)
 - [PR #310: Extract models from model.ts](https://github.com/wasdk/WebAssemblyStudio/pull/310)
+- [PR #311: Implementing drag and drop upload of directories](https://github.com/wasdk/WebAssemblyStudio/pull/311)
 - [Coverage report \[master @ eba017b\]](https://ollelauribostrom.github.io/gsoc/#coverage-2018-06-24)
 - [Mutation report \[master @ eba017b\]](https://ollelauribostrom.github.io/gsoc/#mutation-2018-06-24)
 - [Iteration report](https://github.com/ollelauribostrom/WebAssemblyStudio/wiki/Iteration-Reports#iteration-3)
@@ -81,10 +82,19 @@ _Jun 11 - Jun 24_
 Iteration 4
 -----------
 _Jun 25 - Jul 8_
-- Coverage report (including difference in coverage)
-- List of PRs
-- List of PR-reviews
-- Mutation test results
+- [PR #312: Adding tests for Binary component](https://github.com/wasdk/WebAssemblyStudio/pull/312)
+- [PR #313: Adding tests for BrowserNotSupported](https://github.com/wasdk/WebAssemblyStudio/pull/313)
+- [PR #314: Adding tests for ControlCenter](https://github.com/wasdk/WebAssemblyStudio/pull/314)
+- [PR #316: Adding tests for EditFileDialog](https://github.com/wasdk/WebAssemblyStudio/pull/316)
+- [PR #317: Adding tests for Markdown](https://github.com/wasdk/WebAssemblyStudio/pull/317)
+- [PR #318: Adding tests for NewFileDialog](https://github.com/wasdk/WebAssemblyStudio/pull/318)
+- [PR #319: Ignoring .DS_Store files](https://github.com/wasdk/WebAssemblyStudio/pull/319)
+- [PR #320: Adding tests for Toolbar](https://github.com/wasdk/WebAssemblyStudio/pull/320)
+- [PR #321: Adding tests for ShareDialog](https://github.com/wasdk/WebAssemblyStudio/pull/321)
+- [PR #322: Adding tests for Sandbox](https://github.com/wasdk/WebAssemblyStudio/pull/322)
+- [PR #323: Adding tests for Viz](https://github.com/wasdk/WebAssemblyStudio/pull/323)
+- [PR #324: Adding tests for Widgets](https://github.com/wasdk/WebAssemblyStudio/pull/324)
+- [PR #324: Adding tests for Widgets](https://github.com/wasdk/WebAssemblyStudio/pull/324)
 
 Iteration 5
 -----------
