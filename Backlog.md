@@ -2,14 +2,14 @@ Backlog items
 -------------
 | ID | Task                | Files                                             | Status |
 | -- | ------------------- | ------------------------------------------------- | ------ |
-| 01 | Component tests     | src/components/*                                  | doing   |
+| 01 | Component tests     | src/components/*                                  | done   |
 | 02 | Unit test: models   | src/model.ts                                      | done   |
 | 03 | Unit test: actions  | src/actions/*, src/dispatcher.ts                  | done   |
 | 04 | Unit test: stores   | src/stores/*                                      | done |
-| 05 | Unit test: services | src/service.ts, src/worker.ts, src/message.ts     | todo   |
-| 06 | Unit test: utils    | src/languages/*, src/utils/*, src/utils.ts, src/monaco-extra.ts, src/monaco-utils.ts, src/gulpy.ts, src/index.tsx, src/config.ts, src/errors.ts            | todo   |
+| 05 | Unit test: services | src/service.ts, src/worker.ts, src/message.ts     | doing   |
+| 06 | Unit test: utils    | src/languages/*, src/utils/*, src/utils.ts, src/monaco-extra.ts, src/monaco-utils.ts, src/gulpy.ts, src/index.tsx, src/config.ts, src/errors.ts            | doing   |
 | 07 | Phase 1 evaluation  | -                                                 | done   |
-| 08 | Phase 2 evaluation  | -                                                 | todo   |
+| 08 | Phase 2 evaluation  | -                                                 | doing   |
 | 09 | Final evaluation    | -                                                 | todo   |
 
 Test coverage as acceptance criteria
