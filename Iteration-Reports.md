@@ -41,3 +41,13 @@ Furthermore, be able to catch and log errors originating in the front end - Sent
 - **Mutation score** (higher is better): 36.70%, 1886/5174 _(from: 18.00%, 914/5138)_
 
 A list of deliverables is found [here](https://github.com/ollelauribostrom/WebAssemblyStudio/wiki/Deliverables#iteration-3)
+
+### Iteration 4
+_Jun 25 - Jul 8_   
+
+_todo_   
+
+- **Test coverage**: 75.66% Statements, 74.48% Branches, 75.63% Functions, 75.64% Lines 2509/3317 _(from: 57.74% Statements, 57.19% Branches, 50.14% Functions, 59.47% Lines)_
+- **Mutation score** (higher is better): 50.34%, 2621/5232 _(from: 36.70%, 1886/5174)_
+
+A list of deliverables is found [here](https://github.com/ollelauribostrom/WebAssemblyStudio/wiki/Deliverables#iteration-4)
