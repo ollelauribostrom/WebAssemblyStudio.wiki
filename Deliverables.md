@@ -95,6 +95,16 @@ _Jun 25 - Jul 8_
 - [PR #323: Adding tests for Viz](https://github.com/wasdk/WebAssemblyStudio/pull/323)
 - [PR #324: Adding tests for Widgets](https://github.com/wasdk/WebAssemblyStudio/pull/324)
 - [PR #324: Adding tests for Widgets](https://github.com/wasdk/WebAssemblyStudio/pull/324)
+- [PR #327: Adding tests for App](https://github.com/wasdk/WebAssemblyStudio/pull/327)
+- [PR #328: Adding tests for compilerServices](https://github.com/wasdk/WebAssemblyStudio/pull/328)
+- [PR #329: Fix sourcemapping in coverage reports](https://github.com/wasdk/WebAssemblyStudio/pull/329)
+- [PR #330: Enabling linting for /tests](https://github.com/wasdk/WebAssemblyStudio/pull/330)
+- [PR #331: Hiding the context menu if no actions are provided](https://github.com/wasdk/WebAssemblyStudio/pull/331)
+- [PR #332: Improving the handling of name collisions](https://github.com/wasdk/WebAssemblyStudio/pull/332)
+- [WIKI: Added info about mutation testing](https://github.com/wasdk/WebAssemblyStudio/wiki/Testing)
+- [Coverage report \[master @ e4e3eae\]](https://ollelauribostrom.github.io/gsoc/#coverage-2018-07-08)
+- [Mutation report \[master @ e4e3eae\]](https://ollelauribostrom.github.io/gsoc/#mutation-2018-07-08)
+- [Iteration report](https://github.com/ollelauribostrom/WebAssemblyStudio/wiki/Iteration-Reports#iteration-4)
 
 Iteration 5
 -----------
