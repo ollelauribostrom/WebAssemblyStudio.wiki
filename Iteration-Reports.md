@@ -49,7 +49,7 @@ During iteration 4, the focus has been put on finishing up with component testin
 
 Furthermore, tests have also been added for all compiler services related files. The original plan was to start testing Services during the next iteration but due to some planned time off this task was started a head of schedule.
 
-Worth mentioning is also two small fixes that improves the development environment/code quality in the project. First of all, linting has now been enabled for the /tests folder as well, making it easier for contributors to be consistent in their code style when writing tests. Secondly, the line mapping in the coverage reports have been fixed to correctly map back to the original TypeScript files. This makes it easier to detect which lines that are uncovered and have also corrected coverage measurements for a bunch of files.  
+Worth mentioning are also two small fixes that improves the development environment/code quality in the project. First of all, linting has now been enabled for the /tests folder as well, making it easier for contributors to be consistent in their code style when writing tests. Secondly, the line mapping in the coverage reports have been fixed to correctly map back to the original TypeScript files. This makes it easier to detect which lines that are uncovered and have also corrected coverage measurements for a bunch of files.  
 
 - **Test coverage**: 75.66% Statements, 74.48% Branches, 75.63% Functions, 75.64% Lines 2509/3317 _(from: 57.74% Statements, 57.19% Branches, 50.14% Functions, 59.47% Lines)_
 - **Mutation score** (higher is better): 50.34%, 2621/5232 _(from: 36.70%, 1886/5174)_
