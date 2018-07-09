@@ -45,7 +45,11 @@ A list of deliverables is found [here](https://github.com/ollelauribostrom/WebAs
 ### Iteration 4
 _Jun 25 - Jul 8_   
 
-_todo_   
+During iteration 4, the focus has been put on finishing up with component testing. As planned, tests are now covering all of the components which means that backlog item 01 can be considered done. A majority of the time have been spent on writing tests for the App component using a combination of Enzyme rendering and Snapshot testing.
+
+Furthermore, tests have also been added for all compiler services related files. The original plan was to start testing Services during the next iteration but due to some planned time off this task was started a head of schedule.
+
+Worth mentioning is also two small fixes that improves the development environment/code quality in the project. First of all, linting has now been enabled for the /tests folder as well, making it easier for contributors to be consistent in their code style when writing tests. Secondly, the line mapping in the coverage reports have been fixed to correctly map back to the original TypeScript files. This makes it easier to detect which lines that are uncovered and have also corrected coverage measurements for a bunch of files.  
 
 - **Test coverage**: 75.66% Statements, 74.48% Branches, 75.63% Functions, 75.64% Lines 2509/3317 _(from: 57.74% Statements, 57.19% Branches, 50.14% Functions, 59.47% Lines)_
 - **Mutation score** (higher is better): 50.34%, 2621/5232 _(from: 36.70%, 1886/5174)_
