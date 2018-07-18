@@ -9,7 +9,7 @@ Backlog items
 | 05 | Unit test: services | src/service.ts, src/worker.ts, src/message.ts     | doing   |
 | 06 | Unit test: utils    | src/languages/*, src/utils/*, src/utils.ts, src/monaco-extra.ts, src/monaco-utils.ts, src/gulpy.ts, src/index.tsx, src/config.ts, src/errors.ts            | doing   |
 | 07 | Phase 1 evaluation  | -                                                 | done   |
-| 08 | Phase 2 evaluation  | -                                                 | doing   |
+| 08 | Phase 2 evaluation  | -                                                 | done   |
 | 09 | Final evaluation    | -                                                 | todo   |
 
 Test coverage as acceptance criteria
