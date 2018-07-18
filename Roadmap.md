@@ -73,7 +73,7 @@ _Jul 9 - Jul 22_
 - Phase 2 evaluation (13 Jul)
 - Plan the next iteration
 
-🚩Milestone 13/7: Backlog item 08 done (Phase 2 evaluation) 
+✅Milestone 13/7: Backlog item 08 done (Phase 2 evaluation) 
 
 Iteration 6
 -----------
