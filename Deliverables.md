@@ -109,10 +109,15 @@ _Jun 25 - Jul 8_
 Iteration 5
 -----------
 _Jul 9 - Jul 22_
-- Coverage report (including difference in coverage)
-- List of PRs
-- List of PR-reviews
-- Mutation test results
+- [PR #337: Setting the Stryker logLevel to fatal](https://github.com/wasdk/WebAssemblyStudio/pull/337)
+- [PR #338: Adding tests for registerLanguages and registerTheme](https://github.com/wasdk/WebAssemblyStudio/pull/338)
+- [PR #339: Adding tests for index.tsx](https://github.com/wasdk/WebAssemblyStudio/pull/339)
+- [PR #340: Adding tests for languages](https://github.com/wasdk/WebAssemblyStudio/pull/340)
+- [PR #341: Adding tests for Services](https://github.com/wasdk/WebAssemblyStudio/pull/341)
+- [PR #342: Fix upload & improve the handling of name collisions](https://github.com/wasdk/WebAssemblyStudio/pull/342)
+- [Coverage report \[master @ e3210b1\]](https://ollelauribostrom.github.io/gsoc/#coverage-2018-07-23)
+- [Mutation report \[master @ e3210b1\]](https://ollelauribostrom.github.io/gsoc/#mutation-2018-07-23)
+- [Iteration report](https://github.com/ollelauribostrom/WebAssemblyStudio/wiki/Iteration-Reports#iteration-5)
 
 Iteration 6
 -----------
