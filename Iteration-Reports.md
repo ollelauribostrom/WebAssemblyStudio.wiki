@@ -55,3 +55,13 @@ Worth mentioning are also two small fixes that improves the development environm
 - **Mutation score** (higher is better): 50.34%, 2621/5232 _(from: 36.70%, 1886/5174)_
 
 A list of deliverables is found [here](https://github.com/ollelauribostrom/WebAssemblyStudio/wiki/Deliverables#iteration-4)
+
+### Iteration 5
+_Jul 9 - Jul 22_   
+
+_todo_
+
+- **Test coverage**: 89.03% Statements, 85.71% Branches, 86.84% Functions, 89.24% Lines _(from: 75.66% Statements, 74.48% Branches, 75.63% Functions, 75.64% Lines 2509/3317)_
+- **Mutation score** (higher is better):  _(from: 50.34%, 2621/5232)_
+
+A list of deliverables is found [here](https://github.com/ollelauribostrom/WebAssemblyStudio/wiki/Deliverables#iteration-5)
