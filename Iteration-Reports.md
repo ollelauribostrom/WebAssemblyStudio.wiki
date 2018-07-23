@@ -59,7 +59,11 @@ A list of deliverables is found [here](https://github.com/ollelauribostrom/WebAs
 ### Iteration 5
 _Jul 9 - Jul 22_   
 
-_todo_
+The first week of iteration 5 contained some planned time off as discussed with my mentor. The last week was mostly spent of writing tests for the services (contained in service.ts) resulting in a big overall coverage improvement (+10%). Tests where also added for all language definition files as well as some utilities.
+
+Furthermore, PR #342 provides a rework of two PRs from iteration 4 that reverted / not merged due to some breaking functionality. It fixes file/directory upload via regular input and the handling of name collisions when moving/uploading files (but not when building/assembling/disassembling etc).
+
+Coverage has now reached acceptable levels meaning that the most important task during the final iteration is to publish some results and thoughts about this project. 
 
 - **Test coverage**: 89.03% Statements, 85.71% Branches, 86.84% Functions, 89.24% Lines _(from: 75.66% Statements, 74.48% Branches, 75.63% Functions, 75.64% Lines 2509/3317)_
 - **Mutation score** (higher is better):  _(from: 50.34%, 2621/5232)_
