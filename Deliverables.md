@@ -116,13 +116,24 @@ _Jul 9 - Jul 22_
 - [PR #341: Adding tests for Services](https://github.com/wasdk/WebAssemblyStudio/pull/341)
 - [PR #342: Fix upload & improve the handling of name collisions](https://github.com/wasdk/WebAssemblyStudio/pull/342)
 - [Coverage report \[master @ e3210b1\]](https://ollelauribostrom.github.io/gsoc/#coverage-2018-07-23)
-- [Mutation report \[master @ e3210b1\]](https://ollelauribostrom.github.io/gsoc/#mutation-2018-07-23)
 - [Iteration report](https://github.com/ollelauribostrom/WebAssemblyStudio/wiki/Iteration-Reports#iteration-5)
 
 Iteration 6
 -----------
 _Jul 23 - Aug 5_
-- Coverage report (including difference in coverage)
-- List of PRs
-- List of PR-reviews
-- Mutation test results
+- [PR #346: Updating Stryker](https://github.com/wasdk/WebAssemblyStudio/pull/346)
+- [PR #347: Adding tests for /utils](https://github.com/wasdk/WebAssemblyStudio/pull/347)
+- [PR #352: Adding jest-puppeteer and simple e2e test](https://github.com/wasdk/WebAssemblyStudio/pull/352)
+- [PR #353: Adding tests for util](https://github.com/wasdk/WebAssemblyStudio/pull/353)
+- [Issue: Investigating Issue #351](https://github.com/wasdk/WebAssemblyStudio/issues/351)
+- [Issue: Investigating Issue #354](https://github.com/wasdk/WebAssemblyStudio/issues/354)
+- [PR #355: Adding tests for config.ts](https://github.com/wasdk/WebAssemblyStudio/pull/355)
+- [PR #356: Refactoring component tests](https://github.com/wasdk/WebAssemblyStudio/pull/356)
+- [Medium story - Dynamic imports: Speeding up the initial loading time of WebAssembly Studio](https://medium.com/@ollelauribostr/dynamic-imports-speeding-up-the-initial-loading-time-of-webassembly-studio-9f50b975472a)
+- [Medium story - JavaScript Mutation Testing](https://medium.com/@ollelauribostr/javascript-mutation-testing-2265e961029a)
+- [Medium story - Start measuring code coverage with Jest, Travis CI and Coveralls](https://medium.com/@ollelauribostr/start-measuring-coverage-with-jest-travis-ci-and-coveralls-1867928aca42)
+- [Medium story - How to setup Jest and TypeScript to generate correct coverage reports](https://medium.com/@ollelauribostr/how-to-setup-jest-and-typescript-to-generate-correct-coverage-reports-c5496f8f7749)
+- [Medium story - Improve your test assertions and error messages with jest-enzyme](https://medium.com/@ollelauribostr/improve-your-test-assertions-and-error-messages-with-jest-enzyme-44eec4c8f3da)
+- [Coverage report \[master @ f13b623\]](https://ollelauribostrom.github.io/gsoc/#coverage-2018-08-02)
+- [Mutation report _TODO_]
+- [Iteration report _TODO_]
