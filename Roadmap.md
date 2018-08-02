@@ -85,5 +85,5 @@ _Jul 23 - Aug 5_
 - Generate coverage & mutation reports
 - Final evaluation (14 Aug)
 
-🚩Milestone 29/7: Backlog item 05 done (Unit test: services)   
-🚩Milestone 5/8: Backlog item 06 done (Unit test: utils)
+✅Milestone 29/7: Backlog item 05 done (Unit test: services)   
+✅Milestone 5/8: Backlog item 06 done (Unit test: utils)
