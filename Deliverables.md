@@ -134,6 +134,7 @@ _Jul 23 - Aug 5_
 - [Medium story - Start measuring code coverage with Jest, Travis CI and Coveralls](https://medium.com/@ollelauribostr/start-measuring-coverage-with-jest-travis-ci-and-coveralls-1867928aca42)
 - [Medium story - How to setup Jest and TypeScript to generate correct coverage reports](https://medium.com/@ollelauribostr/how-to-setup-jest-and-typescript-to-generate-correct-coverage-reports-c5496f8f7749)
 - [Medium story - Improve your test assertions and error messages with jest-enzyme](https://medium.com/@ollelauribostr/improve-your-test-assertions-and-error-messages-with-jest-enzyme-44eec4c8f3da)
+- [PR-Review of #357](https://github.com/wasdk/WebAssemblyStudio/pull/357)
 - [Coverage report \[master @ f13b623\]](https://ollelauribostrom.github.io/gsoc/#coverage-2018-08-02)
 - [Mutation report _TODO_]
 - [Iteration report _TODO_]
