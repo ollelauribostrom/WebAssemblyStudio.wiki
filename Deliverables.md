@@ -136,5 +136,5 @@ _Jul 23 - Aug 5_
 - [Medium story - Improve your test assertions and error messages with jest-enzyme](https://medium.com/@ollelauribostr/improve-your-test-assertions-and-error-messages-with-jest-enzyme-44eec4c8f3da)
 - [PR-Review of #357](https://github.com/wasdk/WebAssemblyStudio/pull/357)
 - [Coverage report \[master @ f13b623\]](https://ollelauribostrom.github.io/gsoc/#coverage-2018-08-02)
-- [Mutation report _TODO_]
+- [Mutation report \[master @ f13b623\]](https://ollelauribostrom.github.io/gsoc/#mutation-2018-08-06)
 - [Iteration report _TODO_]
